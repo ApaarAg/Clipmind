@@ -1,0 +1,11 @@
+data/
+*.wav
+*.mp4
+*.jpg
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+clipmind_env/
+.env
+outputs/
+.gradio/

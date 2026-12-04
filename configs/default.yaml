@@ -1,0 +1,27 @@
+# ClipMind default configuration
+
+paths:
+  raw_videos: data/raw_videos
+  audio: data/audio
+  frames: data/frames
+  processed: data/processed
+
+ingest:
+  frame_fps: 0.3333  # 1 frame every 3 seconds
+  sample_rate: 16000
+
+asr:
+  model_size: small
+  hf_model_id: openai/whisper-small
+  language: en
+
+vlm:
+  model_id: Qwen/Qwen2-VL-2B-Instruct
+  max_new_tokens: 128
+  prompt: "Describe what is happening in this image in one sentence."
+
+eval:
+  asr_dataset: openslr/librispeech_asr
+  asr_config: clean
+  asr_split: test
+  max_samples: 20

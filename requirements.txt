@@ -1,0 +1,29 @@
+# Core ML / Multimodal
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.45.0
+accelerate>=0.33.0
+peft>=0.12.0
+bitsandbytes>=0.43.0
+datasets>=2.20.0
+openai-whisper>=20231117
+faster-whisper>=1.0.3
+qwen-vl-utils>=0.0.8
+
+# Evaluation & Tracking
+jiwer>=3.0.4
+wandb>=0.17.0
+pyyaml>=6.0.1
+
+# Media Ingestion
+yt-dlp>=2024.8.6
+imageio-ffmpeg>=0.5.1
+numpy>=1.26.0
+pillow>=10.3.0
+
+# Web App & Deployment
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.8.0
+python-multipart>=0.0.9
+gradio>=4.44.0
