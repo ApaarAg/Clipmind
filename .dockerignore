@@ -1,0 +1,10 @@
+data/
+outputs/
+clipmind_env/
+__pycache__/
+*.pyc
+.git/
+.env
+*.mp4
+*.wav
+*.jpg
